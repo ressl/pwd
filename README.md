@@ -1,4 +1,9 @@
 # go pwd implementation
+<!-- ressl-badges -->
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+![Go](https://img.shields.io/badge/Go-00ADD8)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
+
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/20d4dbf19a82485bbde7f392b9b40a22)](https://www.codacy.com/app/r.ressl/pwd?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=safematix/pwd&amp;utm_campaign=Badge_Grade)
 
 The implementation of pwd in go, print name of current/working directory.
